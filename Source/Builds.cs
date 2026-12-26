@@ -1,0 +1,16 @@
+using System.Collections.Generic;
+static class Builds {
+ public static readonly Dictionary<string,string> Known=new Dictionary<string,string>{
+  {"1cc4cf95ba73a02d6ce61fb8f098a18f16bb0bb9482963e864be5469bae8912d","Steam"},
+  {"c9aba9692406b11a1d6152e9585036417e97d6f1ecee22bf821585db76ab82e5","1"},
+  {"0a9c63afdecbe42527682cb5f62b03ab8e83d810cf8c9b16f5650b73f9b989b1","2"},
+  {"7f544265a91b6f998bd87eb96a29e9649a20e228aa2d0de6c60722eb47791a29","2.1"},
+  {"2b2b8852b109ac20580c7e1f10784dfb3dbf4dce4df8bb891c36686daf71342c","2.2"},
+  {"a2d750db585c06215a405bd5c5f7bd0cd814aa59c63a5e0a2e561f10ea6d961e","2.3"},
+  {"265b76f506f60c61930b9f5b9fa3c2ff8809aa937757382f215dc23260f17866","2.4"},
+  {"1472ab2709f156dd0680303c301680da16d318efd41a6c7d29fa43c202f6d0a3","2.5"},
+  {"27faafa83a7809e0d38eb70b0007b0cc53c3a438db3894b3bb7e73d6eca7e8ca","2.5.1"},
+  {"c18cfa4238211946f43f351660c2944275be4d17e447d56a49a0d0344aa67451","2.5.2"},
+  {"ac61081e2c61c97eb31bc4cb8f8089e6527e4c9cc48edae3120efbb05c4cc03b","2.5.3"},
+ };
+}
